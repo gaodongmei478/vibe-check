@@ -1,11 +1,11 @@
-# Vibe Check
+# Machine-Written Warning Labels
 
-[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
-[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/gaodongmei478/vibe-check/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard)
-[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/gaodongmei478/vibe-check/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+[![make.fun · u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/gaodongmei478/vibe-check/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/gaodongmei478/vibe-check/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 
-One funny, specific line (1–199 characters) naming the vibe this codebase
-gives off. `main.py` writes it to `/output/entry.txt`.
+One sentence of product warning copy for humans, in the voice of an AI that has
+been watching. `main.py` writes it to `/output/entry.txt`.
 
 ## Run it
 
@@ -13,6 +13,5 @@ gives off. `main.py` writes it to `/output/entry.txt`.
 python3 main.py
 ```
 
-The line: *My codebase is a museum of abandoned enthusiasm: three state
-managers, two routers, and a folder called `new2` sitting next to
-`new2-final`.*
+The label: *WARNING: This product includes a safety interlock because we watched
+you for a week and took notes.*

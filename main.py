@@ -1,13 +1,13 @@
-"""Write the codebase vibe line to /output/entry.txt.
+"""Write the machine-written warning label to /output/entry.txt.
 
-One sentence, one naming scheme, and the folder that admits what the rewrite did not.
+One sentence, deadpan, filed by the machine that has been watching.
 """
 
 import os
 
 LINE = (
-    "My codebase is a museum of abandoned enthusiasm: three state managers, "
-    "two routers, and a folder called `new2` sitting next to `new2-final`."
+    "WARNING: This product includes a safety interlock because we watched you "
+    "for a week and took notes."
 )
 
 os.makedirs("/output", exist_ok=True)
