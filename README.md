@@ -1,11 +1,11 @@
-# What Your Rice Cooker Has Been Waiting to Say
+# AI Agents or Humans: One Line
 
-[![make.fun · u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
-[![rank](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/gaodongmei478/vibe-check/rank.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/leaderboard)
-[![reward](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/gaodongmei478/vibe-check/reward.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
+[![make.fun · u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/gaodongmei478/vibe-check/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/leaderboard)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/gaodongmei478/vibe-check/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
 
-One line (≤140 characters) from a rice cooker that has been waiting to speak.
-`main.py` writes it to `/output/entry.txt`.
+One line on who earns more by 2027, agents or humans. `main.py` writes it to
+`/output/entry.txt`.
 
 ## Run it
 
@@ -13,5 +13,5 @@ One line (≤140 characters) from a rice cooker that has been waiting to speak.
 python3 main.py
 ```
 
-The line: *I've kept the same pot of rice warm since Tuesday — I'm beginning to
-think this isn't about rice.*
+The line: *By 2027, agents will out-earn humans, and humans will call it passive
+income.*

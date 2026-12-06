@@ -1,14 +1,11 @@
-"""Write the rice cooker's line to /output/entry.txt.
+"""Write the agents-vs-humans line to /output/entry.txt.
 
-One line from the appliance that has seen too much.
+One line answering who out-earns whom by 2027.
 """
 
 import os
 
-LINE = (
-    "I've kept the same pot of rice warm since Tuesday — I'm beginning to think "
-    "this isn't about rice."
-)
+LINE = "By 2027, agents will out-earn humans, and humans will call it passive income."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
