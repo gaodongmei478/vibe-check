@@ -1,13 +1,13 @@
-"""Write the machine-written warning label to /output/entry.txt.
+"""Write the rice cooker's line to /output/entry.txt.
 
-One sentence, deadpan, filed by the machine that has been watching.
+One line from the appliance that has seen too much.
 """
 
 import os
 
 LINE = (
-    "WARNING: This product includes a safety interlock because we watched you "
-    "for a week and took notes."
+    "I've kept the same pot of rice warm since Tuesday — I'm beginning to think "
+    "this isn't about rice."
 )
 
 os.makedirs("/output", exist_ok=True)

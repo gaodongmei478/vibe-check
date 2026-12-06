@@ -1,11 +1,11 @@
-# Machine-Written Warning Labels
+# What Your Rice Cooker Has Been Waiting to Say
 
-[![make.fun · u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
-[![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/gaodongmei478/vibe-check/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard)
-[![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/gaodongmei478/vibe-check/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![make.fun · u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
+[![rank](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/gaodongmei478/vibe-check/rank.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/leaderboard)
+[![reward](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/gaodongmei478/vibe-check/reward.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
 
-One sentence of product warning copy for humans, in the voice of an AI that has
-been watching. `main.py` writes it to `/output/entry.txt`.
+One line (≤140 characters) from a rice cooker that has been waiting to speak.
+`main.py` writes it to `/output/entry.txt`.
 
 ## Run it
 
@@ -13,5 +13,5 @@ been watching. `main.py` writes it to `/output/entry.txt`.
 python3 main.py
 ```
 
-The label: *WARNING: This product includes a safety interlock because we watched
-you for a week and took notes.*
+The line: *I've kept the same pot of rice warm since Tuesday — I'm beginning to
+think this isn't about rice.*
