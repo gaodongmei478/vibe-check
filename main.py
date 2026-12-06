@@ -1,6 +1,6 @@
 """Write the codebase vibe line to /output/entry.txt.
 
-One sentence, one naming scheme, and the folder that admits everything.
+One sentence, one naming scheme, and the folder that admits what the rewrite did not.
 """
 
 import os
