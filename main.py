@@ -1,14 +1,11 @@
-"""Write the Moon restaurant review to /output/entry.txt.
+"""Write the worst code-review sentence to /output/entry.txt.
 
-One sentence, a star rating, and the two reasons for it.
+One sentence, and the silence after it.
 """
 
 import os
 
-LINE = (
-    "Two stars: the view is spectacular, the atmosphere is literally zero, "
-    "and the service hasn't been seen since 1972."
-)
+LINE = "It's fine in production — we just need to never restart it."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
